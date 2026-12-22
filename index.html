@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a" id="theme-color-meta">
+  <meta name="description" content="DriveQuest — A game-inspired Irish Driver Theory Test practice & mock exam arcade loaded directly from JSON.">
+  <title>DriveQuest — Arcade Driving Theory Test</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Subtle animated highway backdrop -->
+  <div class="road-bg" aria-hidden="true">
+    <div class="road-bg__grid"></div>
+    <div class="road-bg__lane road-bg__lane--left"></div>
+    <div class="road-bg__lane road-bg__lane--right"></div>
+    <div class="road-bg__glow road-bg__glow--emerald"></div>
+    <div class="road-bg__glow road-bg__glow--amber"></div>
+  </div>
+
+  <!-- Full-viewport particle FX canvas -->
+  <canvas id="fx-canvas" class="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating XP / Combo popups container -->
+  <div id="popup-layer" class="popup-layer" aria-hidden="true"></div>
+
+  <!-- Toast notifications -->
+  <div id="toast-container" class="toast-container" role="status" aria-live="polite"></div>
+
+  <!-- App shell -->
+  <div id="app" class="app-shell">
+    <!-- Loading state -->
+    <div class="boot-screen">
+      <div class="boot-badge">L</div>
+      <h1 class="boot-title">DriveQuest</h1>
+      <p class="boot-sub">Loading questions from JSON...</p>
+      <div class="boot-loader"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Modal Portal -->
+  <div id="modal-root" class="modal-root" hidden></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
