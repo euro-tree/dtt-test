@@ -501,7 +501,7 @@
    "Your vehicles braking ability and it will increase your fuel consumption."
   ],
   "image": null,
-  "answer": null
+  "answer": "Your vehicles braking ability and it will increase your fuel consumption."
  },
  {
   "id": "5ba734136402",
@@ -513,7 +513,7 @@
    "Pedestrians are not permitted to cross here."
   ],
   "image": "photos/photo_15729_0.jpg",
-  "answer": null
+  "answer": "Pedestrian crossing."
  },
  {
   "id": "6442b188c1db",
@@ -525,7 +525,7 @@
    "Change to a higher gear."
   ],
   "image": null,
-  "answer": null
+  "answer": "Stop in a safe place and investigate the oil levels."
  },
  {
   "id": "703cc74f287c",
@@ -537,7 +537,7 @@
    "When your tyres are warm."
   ],
   "image": null,
-  "answer": null
+  "answer": "When your tyres are cold."
  },
  {
   "id": "7ab5f6c4dacb",
@@ -549,7 +549,7 @@
    "The red car."
   ],
   "image": "photos/photo_15722_0.jpg",
-  "answer": null
+  "answer": "Both vehicles."
  },
  {
   "id": "85c71d1c1994",
@@ -561,7 +561,7 @@
    "70 km/h."
   ],
   "image": null,
-  "answer": null
+  "answer": "80 km/h."
  },
  {
   "id": "86e62e78d992",
@@ -573,7 +573,7 @@
    "The central reserve or obstruction begins."
   ],
   "image": "photos/photo_15715_0.jpg",
-  "answer": null
+  "answer": "The central reserves or obstruction ends."
  },
  {
   "id": "a71a7c6e008e",
@@ -585,7 +585,7 @@
    "Your steering feel lighter than previously."
   ],
   "image": null,
-  "answer": null
+  "answer": "Your vehicle doesn’t stop as effectively as before."
  },
  {
   "id": "4346393ad95d",
@@ -597,7 +597,7 @@
    "Your ability to steer and brake effectively would be increased."
   ],
   "image": null,
-  "answer": null
+  "answer": "Your ability to steer and brake effectively would be reduced."
  },
  {
   "id": "2acfa8eeccb4",
@@ -609,7 +609,7 @@
    "A child may be in your blind spot."
   ],
   "image": "photos/photo_15708_0.jpg",
-  "answer": null
+  "answer": "A child may run onto the road to retrieve the ball."
  },
  {
   "id": "360315f0fcfb",
@@ -621,7 +621,7 @@
    "Give way to vehicles from the left."
   ],
   "image": "photos/photo_15705_0.jpg",
-  "answer": null
+  "answer": "Give way to vehicles from the right."
  },
  {
   "id": "8aed6f7db671",
@@ -633,7 +633,7 @@
    "Try to get other drivers to stop and assist."
   ],
   "image": null,
-  "answer": null
+  "answer": "Pull in safely to the hard shoulder and call the Gardai."
  },
  {
   "id": "2b2ef1d49d4a",
@@ -645,7 +645,7 @@
    "Switch off all your lights."
   ],
   "image": null,
-  "answer": null
+  "answer": "Switch your rear-view mirror to night driving mode."
  },
  {
   "id": "2999db4d8f7b",
@@ -657,7 +657,7 @@
    "There is a problem with your braking system."
   ],
   "image": "photos/photo_15698_0.jpg",
-  "answer": null
+  "answer": "There is a problem with your braking system."
  },
  {
   "id": "7489d7b9a8c2",
@@ -669,7 +669,7 @@
    "It wouldn't effect it."
   ],
   "image": null,
-  "answer": null
+  "answer": "Your vehicle may sway from side to side."
  },
  {
   "id": "054bbc2d956b",
@@ -681,7 +681,7 @@
    "Apply the brake firmly and hold the position."
   ],
   "image": null,
-  "answer": null
+  "answer": "Apply the brake firmly and hold the position."
  },
  {
   "id": "1f02eb45d6e2",
@@ -693,7 +693,7 @@
    "Ensuring your car has enough fuel at all times."
   ],
   "image": null,
-  "answer": null
+  "answer": "By gently accelarating and changing gears appropriately."
  },
  {
   "id": "3495a193da1b",
@@ -705,7 +705,7 @@
    "The cyclist wishes to make a right turn."
   ],
   "image": "photos/photo_15689_0.jpg",
-  "answer": null
+  "answer": "The cyclist wishes to make a right turn."
  },
  {
   "id": "f3d2e218f22b",
@@ -717,7 +717,7 @@
    "Keep a safe distance behind until you can safely overtake on the inside or let it make the turn."
   ],
   "image": null,
-  "answer": null
+  "answer": "Keep a safe distance behind until you can safely overtake on the inside or let it make the turn."
  },
  {
   "id": "35a8262b28f0",
@@ -729,7 +729,7 @@
    "Turn your wipers on to their highest speed."
   ],
   "image": null,
-  "answer": null
+  "answer": "Turn your wipers on to their highest speed."
  },
  {
   "id": "0e72f5b2b8fd",
@@ -741,7 +741,7 @@
    "Two times a year."
   ],
   "image": null,
-  "answer": null
+  "answer": "You should check it at regular intervals."
  },
  {
   "id": "ca8e288971c0",
@@ -753,7 +753,7 @@
    "Between 7:30am - 8:30pm."
   ],
   "image": null,
-  "answer": null
+  "answer": "If you have broken down."
  },
  {
   "id": "c84a62da3238",
@@ -765,7 +765,7 @@
    "The driver wished to make a left turn."
   ],
   "image": "photos/photo_15678_0.jpg",
-  "answer": null
+  "answer": "The driver wishes to reduce speed or stop."
  },
  {
   "id": "715293ca5392",
@@ -777,7 +777,7 @@
    "It will make steering and braking more difficult."
   ],
   "image": null,
-  "answer": null
+  "answer": "It will make steering and braking more difficult."
  },
  {
   "id": "8d69b698af3a",
@@ -789,7 +789,7 @@
    "If the vehicle is going too slow."
   ],
   "image": null,
-  "answer": null
+  "answer": "If the vehicle is indicating to turn right."
  },
  {
   "id": "1a1b22777e63",
@@ -801,7 +801,7 @@
    "If driving between 9pm and 9am."
   ],
   "image": null,
-  "answer": null
+  "answer": "If there is approaching traffic."
  },
  {
   "id": "50bb83e0dce8",
@@ -813,7 +813,7 @@
    "No passing on the right."
   ],
   "image": "photos/photo_15666_0.jpg",
-  "answer": null
+  "answer": "Overtaking not permitted."
  },
  {
   "id": "a0ee2cbb7b1f",
@@ -825,7 +825,7 @@
    "Your tyre pressure may be increased."
   ],
   "image": null,
-  "answer": null
+  "answer": "Your tyre grip will be reduced (especially in wet weather)."
  },
  {
   "id": "8f68652d534b",
@@ -837,7 +837,7 @@
    "Your right indicator is on."
   ],
   "image": "photos/photo_15661_0.jpg",
-  "answer": null
+  "answer": "Your battery is not being charged properly."
  },
  {
   "id": "5e0bbfa06ad5",
@@ -849,7 +849,7 @@
    "Low beam headlights."
   ],
   "image": null,
-  "answer": null
+  "answer": "Your dipped headlights."
  },
  {
   "id": "37f9087b0dc5",
@@ -861,7 +861,7 @@
    "Stop your vehicle."
   ],
   "image": "photos/photo_15656_0.jpg",
-  "answer": null
+  "answer": "You must stop before or when you reach the sign."
  },
  {
   "id": "d642d64cbf62",
@@ -873,7 +873,7 @@
    "Eat something."
   ],
   "image": null,
-  "answer": null
+  "answer": "Stop in a safe place and get some fresh air and stretch your legs. Get a caffeine drink if possible."
  },
  {
   "id": "a61cbf4fab96",
@@ -885,7 +885,7 @@
    "Speed up and pass any children out."
   ],
   "image": "photos/photo_15651_0.jpg",
-  "answer": null
+  "answer": "Slow down and prepare to stop as there may be more children to follow."
  },
  {
   "id": "82cbed1881b7",
@@ -897,7 +897,7 @@
    "You will need to turn right due to road works."
   ],
   "image": "photos/photo_15648_0.jpg",
-  "answer": null
+  "answer": "You will need to turn left due to road works."
  },
  {
   "id": "3e5ac492080a",
@@ -909,7 +909,7 @@
    "That other vehicles may crash into the back of you."
   ],
   "image": null,
-  "answer": null
+  "answer": "That pedestrians and cyclists may come up on your inside."
  },
  {
   "id": "a3460006e6e0",
@@ -921,7 +921,7 @@
    "The vehicles axel."
   ],
   "image": null,
-  "answer": null
+  "answer": "You should check the tyre pressure and if the wheel nuts are screwed on properly."
  },
  {
   "id": "c8b209ac651c",
@@ -933,7 +933,7 @@
    "Flashing green."
   ],
   "image": null,
-  "answer": null
+  "answer": "Amber."
  },
  {
   "id": "b97cd0e9a2cb",
@@ -945,7 +945,7 @@
    "That your licence plate can be seen clearly other vehicles."
   ],
   "image": null,
-  "answer": null
+  "answer": "Ensure the load is evenly distributed."
  },
  {
   "id": "23e8c7e372e8",
@@ -957,7 +957,7 @@
    "Your visibility will be reduced."
   ],
   "image": null,
-  "answer": null
+  "answer": "Your visibility will be reduced."
  },
  {
   "id": "2b31f635bb5e",
@@ -969,7 +969,7 @@
    "No overtaking allowed."
   ],
   "image": "photos/photo_15632_0.jpg",
-  "answer": null
+  "answer": "It marks the edge of the road or the hard shoulder."
  },
  {
   "id": "3ec15583f80a",
@@ -981,7 +981,7 @@
    "Buses only."
   ],
   "image": null,
-  "answer": null
+  "answer": "Buses only."
  },
  {
   "id": "eadc920f01cf",
@@ -993,7 +993,7 @@
    "Wipe off the condensation with a dry cloth and turn on your demister system."
   ],
   "image": null,
-  "answer": null
+  "answer": "Wipe off the condensation with a dry cloth and turn on your demister system."
  },
  {
   "id": "e323f4999b65",
@@ -1005,7 +1005,7 @@
    "If you are only driving it a couple of kms."
   ],
   "image": null,
-  "answer": null
+  "answer": "All trailers must display a rear number plate when driving on public roads."
  },
  {
   "id": "43e8d70cdca2",
@@ -1017,7 +1017,7 @@
    "Pull into the right lane."
   ],
   "image": "photos/photo_15620_0.jpg",
-  "answer": null
+  "answer": "Drive straight ahead or make a left turn."
  },
  {
   "id": "b39429164b3c",
@@ -1029,7 +1029,7 @@
    "Your tyre pressure is lower on a wet road."
   ],
   "image": null,
-  "answer": null
+  "answer": "Your tyres have less grip."
  },
  {
   "id": "a7132e3e4ea5",
@@ -1041,7 +1041,7 @@
    "If there is a broken white line."
   ],
   "image": null,
-  "answer": null
+  "answer": "Never."
  },
  {
   "id": "a026eec1b1d3",
@@ -1053,7 +1053,7 @@
    "You may not cross the line under any circumstance."
   ],
   "image": "photos/photo_15612_0.jpg",
-  "answer": null
+  "answer": "You may cross the broken white line to pass out or avoid an obstruction."
  },
  {
   "id": "31ae48235022",
@@ -1065,7 +1065,7 @@
    "Straight ahead."
   ],
   "image": null,
-  "answer": null
+  "answer": "Left."
  },
  {
   "id": "a68e31e4598f",
@@ -1077,7 +1077,7 @@
    "120 km per hour."
   ],
   "image": null,
-  "answer": null
+  "answer": "80km per hour."
  },
  {
   "id": "0b0f38e00e70",
@@ -1089,7 +1089,7 @@
    "Turn on your hazard lights."
   ],
   "image": null,
-  "answer": null
+  "answer": "Adjust the angle of your mirror temporarily."
  },
  {
   "id": "f2acb4a01c3f",
@@ -1101,7 +1101,7 @@
    "Stay close to the vehicle."
   ],
   "image": null,
-  "answer": null
+  "answer": "You can overtake in the left lane."
  },
  {
   "id": "4c46835fc880",
@@ -1113,7 +1113,7 @@
    "Maintain a safe distance behind the bus until it has turned."
   ],
   "image": null,
-  "answer": null
+  "answer": "Maintain a safe distance behind the bus until it has turned."
  },
  {
   "id": "db6811877fb4",
@@ -1125,7 +1125,7 @@
    "Drive around the flooded area."
   ],
   "image": null,
-  "answer": null
+  "answer": "Slow down and switch to a low gear."
  },
  {
   "id": "66665f003e68",
@@ -1137,7 +1137,7 @@
    "The cyclist wants to make a right turn."
   ],
   "image": "photos/photo_15596_0.jpg",
-  "answer": null
+  "answer": "The cyclist wants to move out or make a right turn."
  },
  {
   "id": "a1d230e620e7",
@@ -1149,7 +1149,7 @@
    "Make sure all passengers are out of the vehicle."
   ],
   "image": null,
-  "answer": null
+  "answer": "Engage the handbrake, turn off the engine and place the vehicle into a low gear."
  },
  {
   "id": "bc2eed6ebaa2",
@@ -1161,7 +1161,7 @@
    "They should walk an alternative route."
   ],
   "image": null,
-  "answer": null
+  "answer": "Right side of the road (facing traffic)."
  },
  {
   "id": "00368bf8056e",
@@ -1173,7 +1173,7 @@
    "T-junction ahead."
   ],
   "image": "photos/photo_15587_0.jpg",
-  "answer": null
+  "answer": "The road is narrowing ahead."
  },
  {
   "id": "b355dce73adc",
@@ -1185,7 +1185,7 @@
    "Accelerating harshly, braking cautiously, driving too fast."
   ],
   "image": null,
-  "answer": null
+  "answer": "If you accelerate harshly at the wrong time, apply the brake too strongly or drive too fast."
  },
  {
   "id": "3e20f4fcf534",
