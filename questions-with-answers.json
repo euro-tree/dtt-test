@@ -549,7 +549,7 @@
    "The red car."
   ],
   "image": "photos/photo_15722_0.jpg",
-  "answer": "Both vehicles."
+  "answer": "The red car."
  },
  {
   "id": "85c71d1c1994",
@@ -1197,7 +1197,7 @@
    "To prevent wear and tear to the engine."
   ],
   "image": null,
-  "answer": null
+  "answer": "So that the engine will start."
  },
  {
   "id": "ba41390274d6",
@@ -1209,7 +1209,7 @@
    "Road works machinery."
   ],
   "image": null,
-  "answer": null
+  "answer": "Pedestrians, cyclists and motorcyclists."
  },
  {
   "id": "207cf476008b",
@@ -1221,7 +1221,7 @@
    "Falling leaves may block your view."
   ],
   "image": "photos/photo_15578_0.jpg",
-  "answer": null
+  "answer": "You have a higher chance of skidding."
  },
  {
   "id": "4a12149436e3",
@@ -1233,7 +1233,7 @@
    "Pull your vehicle to the left or into the hard shoulder."
   ],
   "image": null,
-  "answer": null
+  "answer": "Stop at the line, observe and proceed when safe to do so."
  },
  {
   "id": "971fcf309529",
@@ -1245,7 +1245,7 @@
    "Blue background with a white L."
   ],
   "image": null,
-  "answer": null
+  "answer": "White background with a red L."
  },
  {
   "id": "af8b34e8d30d",
@@ -1257,7 +1257,7 @@
    "It wouldn't make any difference."
   ],
   "image": null,
-  "answer": null
+  "answer": "It wouldn't make any difference."
  },
  {
   "id": "81c0af24c16b",
@@ -1269,7 +1269,7 @@
    "You must stop at the sign."
   ],
   "image": "photos/photo_15569_0.jpg",
-  "answer": null
+  "answer": "You must stop at the sign."
  },
  {
   "id": "b938e0d746cf",
@@ -1281,7 +1281,7 @@
    "Pass it out to the right."
   ],
   "image": null,
-  "answer": null
+  "answer": "Keep a safe distance and let it complete the turn."
  },
  {
   "id": "add1a13951e4",
@@ -1293,7 +1293,7 @@
    "Have someone else hold the vehicle."
   ],
   "image": null,
-  "answer": null
+  "answer": "Engage the handbrake and put the vehicle into a low gear before jacking it up."
  },
  {
   "id": "35df37b0eb39",
@@ -1305,7 +1305,7 @@
    "Place your phone between your ear and shoulder and use it that way."
   ],
   "image": null,
-  "answer": null
+  "answer": "Pull your vehicle into a safe place to use the phone."
  },
  {
   "id": "84c036980e8f",
@@ -1317,7 +1317,7 @@
    "Stop the vehicle and investigate the issue."
   ],
   "image": null,
-  "answer": null
+  "answer": "Stop the vehicle and investigate the issue."
  },
  {
   "id": "0e7b8553e8f9",
@@ -1329,7 +1329,7 @@
    "Stay in your vehicle."
   ],
   "image": null,
-  "answer": null
+  "answer": "Turn on your hazard light and stand outside the vehicle."
  },
  {
   "id": "26d820fc693b",
@@ -1341,7 +1341,7 @@
    "The road surface ahead is uneven."
   ],
   "image": null,
-  "answer": null
+  "answer": "There is a potential danger ahead or to the side."
  },
  {
   "id": "46a9cf2161d5",
@@ -1353,7 +1353,7 @@
    "A special section of road only for cyclists."
   ],
   "image": null,
-  "answer": null
+  "answer": "No stopping or parking allowed in this area during certain hours."
  },
  {
   "id": "53d035382d53",
@@ -1365,7 +1365,7 @@
    "Use your left foot to operate the accelerator and brake."
   ],
   "image": null,
-  "answer": null
+  "answer": "Use your right foor to operate the accelerator and brake."
  },
  {
   "id": "d65482e68f3b",
@@ -1377,7 +1377,7 @@
    "Give extra space between you and the cyclist in case he/she is blown off path."
   ],
   "image": null,
-  "answer": null
+  "answer": "Give extra space between you and the cyclist in case he/she is blown off path."
  },
  {
   "id": "c4d12975eb0d",
@@ -1389,7 +1389,7 @@
    "Only move out when safe to do so and watch carefully in both directions."
   ],
   "image": null,
-  "answer": null
+  "answer": "Only move out when safe to do so and watch carefully in both directions."
  },
  {
   "id": "1d2f78a3856f",
@@ -1401,7 +1401,7 @@
    "You would start to feel anger towards other road-users."
   ],
   "image": null,
-  "answer": null
+  "answer": "You would feel sick or drowsy."
  },
  {
   "id": "2f1a90482d08",
@@ -1413,7 +1413,7 @@
    "Your hazard lights."
   ],
   "image": null,
-  "answer": null
+  "answer": "Your dipped headlights."
  },
  {
   "id": "9332f1e0f7b3",
@@ -1425,7 +1425,7 @@
    "You won't have a safe stopping distnace in case you need to brake suddenly."
   ],
   "image": null,
-  "answer": null
+  "answer": "You won't have a safe stopping distnace in case you need to brake suddenly."
  },
  {
   "id": "36fa95851c1a",
@@ -1437,7 +1437,7 @@
    "You are entering an urban area."
   ],
   "image": "photos/photo_15525_0.jpg",
-  "answer": null
+  "answer": "School children crossing."
  },
  {
   "id": "742d8d7710fe",
@@ -1449,7 +1449,7 @@
    "Stay close to the cyclist."
   ],
   "image": null,
-  "answer": null
+  "answer": "Keep your distance until you can overtake safely."
  },
  {
   "id": "3eda652d22f5",
@@ -1461,7 +1461,7 @@
    "Drive it as normal."
   ],
   "image": null,
-  "answer": null
+  "answer": "Take it to a vehicle repair shop."
  },
  {
   "id": "5ee2f153d5e3",
@@ -1473,7 +1473,7 @@
    "Motorway entrance ahead."
   ],
   "image": "photos/photo_15516_0.jpg",
-  "answer": null
+  "answer": "Motorway ends ahead."
  },
  {
   "id": "4854c00dacb3",
@@ -1485,7 +1485,7 @@
    "Try to get other drivers to stop and assist."
   ],
   "image": null,
-  "answer": null
+  "answer": "Carefully move the person but only if there is a threat of fire or increased injury."
  },
  {
   "id": "e034342d3af1",
@@ -1497,7 +1497,7 @@
    "Speed up and drive quickly past the other vehicle."
   ],
   "image": null,
-  "answer": null
+  "answer": "Slow down and allow enough space between your vehicle and the oncoming vehicle."
  },
  {
   "id": "bb261b3b331d",
@@ -1509,7 +1509,7 @@
    "You will lose control of the vehicle."
   ],
   "image": null,
-  "answer": null
+  "answer": "Your steering will pull to the side."
  },
  {
   "id": "be866fbc52fa",
@@ -1521,7 +1521,7 @@
    "Look out for any changes in the surface of the road."
   ],
   "image": null,
-  "answer": null
+  "answer": "Be aware of other vehicles that may suddenly slow down or swap lanes."
  },
  {
   "id": "4e6285840940",
@@ -1533,7 +1533,7 @@
    "It quadruples your stopping distance."
   ],
   "image": null,
-  "answer": null
+  "answer": "It doubles your stopping distance."
  },
  {
   "id": "d13849884fd4",
@@ -1545,7 +1545,7 @@
    "You are approaching a series of dangerous corners."
   ],
   "image": "photos/photo_15503_0.jpg",
-  "answer": null
+  "answer": "You are approaching a series of dangerous corners."
  },
  {
   "id": "f1eec34f1713",
@@ -1557,7 +1557,7 @@
    "Be aware of approaching and crossing vehicles."
   ],
   "image": null,
-  "answer": null
+  "answer": "Be aware of approaching and crossing vehicles."
  },
  {
   "id": "12daa4b1de5f",
@@ -1569,7 +1569,7 @@
    "Tram lane to the left."
   ],
   "image": "photos/photo_15498_0.jpg",
-  "answer": null
+  "answer": "Tram lane to the left."
  },
  {
   "id": "be4fb20cd132",
@@ -1581,7 +1581,7 @@
    "You may but use caution."
   ],
   "image": "photos/photo_15495_0.jpg",
-  "answer": null
+  "answer": "You should not because you do not have a clear line of sight."
  },
  {
   "id": "e01a4f1b4c23",
@@ -1593,7 +1593,7 @@
    "Rain makes your vehicle more likely to skid."
   ],
   "image": "photos/photo_15489_0.jpg",
-  "answer": null
+  "answer": "Rain makes your vehicle more likely to skid."
  },
  {
   "id": "7d34e8632e96",
@@ -1605,7 +1605,7 @@
    "Turn on all lights."
   ],
   "image": null,
-  "answer": null
+  "answer": "Turn off the engine."
  },
  {
   "id": "880924908e57",
@@ -1617,7 +1617,7 @@
    "It prevents issues with the engine."
   ],
   "image": null,
-  "answer": null
+  "answer": "It helps to lubricate the parts in the engine."
  },
  {
   "id": "4e8afbfc0481",
@@ -1629,7 +1629,7 @@
    "The cyclist wishes to reduce speed or stop."
   ],
   "image": "photos/photo_15475_0.jpg",
-  "answer": null
+  "answer": "The cyclist wishes to continue straight."
  },
  {
   "id": "091536720107",
@@ -1641,7 +1641,7 @@
    "If your vehicle is larger than most others."
   ],
   "image": null,
-  "answer": null
+  "answer": "If the tyres are fitted to a different axle."
  },
  {
   "id": "4e5d95311c4a",
@@ -1653,7 +1653,7 @@
    "Minimum legal speed limit is 120km/h."
   ],
   "image": "photos/photo_15470_0.jpg",
-  "answer": null
+  "answer": "Max. legal speed limit os 120km/h."
  },
  {
   "id": "64e50f68f3c6",
@@ -1665,7 +1665,7 @@
    "Stop in a safe place and then use the phone."
   ],
   "image": null,
-  "answer": null
+  "answer": "Stop in a safe place and then use the phone."
  },
  {
   "id": "e9e0db47f452",
@@ -1677,7 +1677,7 @@
    "It marks the end of the central reserve or the obstruction."
   ],
   "image": "photos/photo_15464_0.jpg",
-  "answer": null
+  "answer": "It marks the beginning of the central reserve or an obstruction."
  },
  {
   "id": "3820437f35b7",
@@ -1689,7 +1689,7 @@
    "Yes, if you are only parking there for a short time."
   ],
   "image": null,
-  "answer": null
+  "answer": "You can, but only with the owners permission."
  },
  {
   "id": "9450e9e18296",
@@ -1701,7 +1701,7 @@
    "No overtaking allowed."
   ],
   "image": "photos/photo_15459_0.jpg",
-  "answer": null
+  "answer": "You cannot cross over the broken white line unless you consider it safe."
  },
  {
   "id": "6d47f9cce69b",
@@ -1713,7 +1713,7 @@
    "Vehicles driving towards you may have overly bright headlights."
   ],
   "image": null,
-  "answer": null
+  "answer": "You may fall asleep whilst driving."
  },
  {
   "id": "e5ce09e5aca5",
@@ -1725,7 +1725,7 @@
    "Turn the steering wheel in the same direction as the front wheels."
   ],
   "image": null,
-  "answer": null
+  "answer": "Remove your foot from the accelerator."
  },
  {
   "id": "43c0453e64ac",
@@ -1737,7 +1737,7 @@
    "Reduce speed and be ready to stop if required."
   ],
   "image": null,
-  "answer": null
+  "answer": "Reduce speed and be ready to stop if required."
  },
  {
   "id": "d53804b75a51",
@@ -1749,7 +1749,7 @@
    "The engine won't start."
   ],
   "image": null,
-  "answer": null
+  "answer": "The engine won't start."
  },
  {
   "id": "513c8dd04d6d",
@@ -1761,7 +1761,7 @@
    "Give way to vehicles to the left."
   ],
   "image": "photos/photo_15446_0.jpg",
-  "answer": null
+  "answer": "Right turn not permitted."
  },
  {
   "id": "433ed247b1af",
@@ -1773,7 +1773,7 @@
    "Continue driving through carefully."
   ],
   "image": "photos/photo_15443_0.jpg",
-  "answer": null
+  "answer": "Stop and let the approaching vehicle pass, continue before the truck."
  },
  {
   "id": "cc1436bf60d3",
@@ -1785,7 +1785,7 @@
    "Speed up and pass press the brake hard if needed."
   ],
   "image": "photos/photo_15440_0.jpg",
-  "answer": null
+  "answer": "Slow down and be ready to stop if needed."
  },
  {
   "id": "a8fec8cbc1b1",
@@ -1797,7 +1797,7 @@
    "The children may fall onto an adult."
   ],
   "image": null,
-  "answer": null
+  "answer": "If you have to brake suddenly they will be thrown to the front."
  },
  {
   "id": "f61048260abb",
@@ -1809,7 +1809,7 @@
    "Makes you less likely to be involved in a crash."
   ],
   "image": null,
-  "answer": null
+  "answer": "It reduces emissions and fuel consumption and makes you a more efficient driver."
  },
  {
   "id": "077712fe7d3e",
@@ -1821,7 +1821,7 @@
    "There is dirt or debris stuck to the brake pad."
   ],
   "image": null,
-  "answer": null
+  "answer": "There is an error with your brake fluid system."
  },
  {
   "id": "44248decadeb",
@@ -1833,7 +1833,7 @@
    "Motorway only."
   ],
   "image": null,
-  "answer": null
+  "answer": "All road types except for motorways."
  },
  {
   "id": "c38024e9e214",
@@ -1845,7 +1845,7 @@
    "Your insurance company."
   ],
   "image": null,
-  "answer": null
+  "answer": "The drivers."
  },
  {
   "id": "79cd76c6fcd1",
@@ -1857,7 +1857,7 @@
    "Stay calm."
   ],
   "image": null,
-  "answer": null
+  "answer": "Stay calm."
  },
  {
   "id": "d02eceb4459e",
@@ -1869,7 +1869,7 @@
    "May be deer on the road ahead."
   ],
   "image": "photos/photo_15414_0.jpg",
-  "answer": null
+  "answer": "May be cattle or other farm animals on the road ahead."
  },
  {
   "id": "d7bcbfdebbee",
@@ -1881,7 +1881,7 @@
    "Yield to traffic to the right."
   ],
   "image": "photos/photo_15411_0.jpg",
-  "answer": null
+  "answer": "Approaching a T-junction with two roads of the same importance."
  },
  {
   "id": "43adc670f703",
@@ -1893,7 +1893,7 @@
    "Lie them on their front."
   ],
   "image": null,
-  "answer": null
+  "answer": "Place a blanket over them and loosen any tight clothing around their neck."
  },
  {
   "id": "554267f214b6",
@@ -1905,7 +1905,7 @@
    "Slow down."
   ],
   "image": null,
-  "answer": null
+  "answer": "Maintain a safe distance and be ready to apply the brake if needed."
  },
  {
   "id": "0b9100ac5fc2",
@@ -1917,7 +1917,7 @@
    "Never."
   ],
   "image": null,
-  "answer": null
+  "answer": "Never."
  },
  {
   "id": "0042a6f37967",
@@ -1929,7 +1929,7 @@
    "Only cyclists."
   ],
   "image": null,
-  "answer": null
+  "answer": "Cyclists, taxis and buses."
  },
  {
   "id": "9f6fbb28ddc0",
@@ -1941,7 +1941,7 @@
    "You are almost out of fuel."
   ],
   "image": null,
-  "answer": null
+  "answer": "One of your indicator bulbs has blown."
  },
  {
   "id": "e9ed760d23b6",
@@ -1953,7 +1953,7 @@
    "Only obey when there are road workers there."
   ],
   "image": null,
-  "answer": null
+  "answer": "You must obey the traffic lights always."
  },
  {
   "id": "cf20555869ef",
@@ -1965,7 +1965,7 @@
    "Motorways."
   ],
   "image": null,
-  "answer": null
+  "answer": "Motorways."
  },
  {
   "id": "e4a503fe7bca",
@@ -1977,7 +1977,7 @@
    "Drive at a reduced speed and take extra care on the road."
   ],
   "image": null,
-  "answer": null
+  "answer": "Drive at a reduced speed and take extra care on the road."
  },
  {
   "id": "ec02b89d43a9",
@@ -1989,7 +1989,7 @@
    "You are approaching merging and diverging traffic."
   ],
   "image": "photos/photo_15372_0.jpg",
-  "answer": null
+  "answer": "Approaching a mini-roundabout."
  },
  {
   "id": "6da8d503497f",
@@ -2001,7 +2001,7 @@
    "In the section with double white lines only."
   ],
   "image": null,
-  "answer": null
+  "answer": "When you reach the 2-lane section."
  },
  {
   "id": "0b0f1d9c1b4c",
@@ -2013,7 +2013,7 @@
    "Turn on your hazard lights."
   ],
   "image": null,
-  "answer": null
+  "answer": "Ensure to turn your steering wheel in to the curb."
  },
  {
   "id": "91f4aeba4031",
@@ -2025,7 +2025,7 @@
    "Pull your vehicle to the left or into the hard shoulder."
   ],
   "image": null,
-  "answer": null
+  "answer": "Slow down and overtake the cattle carefully."
  },
  {
   "id": "70aefb896774",
@@ -2037,7 +2037,7 @@
    "It reduces damage and wear and tear on the engine."
   ],
   "image": null,
-  "answer": null
+  "answer": "It stops sediment from circulating in the oil."
  },
  {
   "id": "54b3899d6b4d",
@@ -2049,7 +2049,7 @@
    "When driving at night."
   ],
   "image": null,
-  "answer": null
+  "answer": "All the time."
  },
  {
   "id": "7450406f4a46",
@@ -2061,7 +2061,7 @@
    "Speed up and overtake the bus on the right."
   ],
   "image": null,
-  "answer": null
+  "answer": "Maintain a safe distance behind the bus and let it turn."
  },
  {
   "id": "eae3e4231654",
@@ -2073,7 +2073,7 @@
    "It doesn't effect it."
   ],
   "image": null,
-  "answer": null
+  "answer": "Your road holding ability will be lower than if you were driving at the speed limit."
  },
  {
   "id": "08189721141d",
@@ -2085,7 +2085,7 @@
    "Give them extra space in case they make a sudden movement."
   ],
   "image": null,
-  "answer": null
+  "answer": "Give them extra space in case they make a sudden movement."
  },
  {
   "id": "aab6ef04ee1b",
@@ -2097,7 +2097,7 @@
    "It offers the best performance in roadholding."
   ],
   "image": null,
-  "answer": null
+  "answer": "It offers the best performance in roadholding."
  },
  {
   "id": "06c147cc935d",
@@ -2109,7 +2109,7 @@
    "Reduce speed and get ready to stop."
   ],
   "image": "photos/photo_15351_0.jpg",
-  "answer": null
+  "answer": "Give way to the yellow car already on the roundabout."
  },
  {
   "id": "c66b9e33c265",
@@ -2121,7 +2121,7 @@
    "Roadworks ahead."
   ],
   "image": "photos/photo_15348_0.jpg",
-  "answer": null
+  "answer": "Pedestrians must cross to the right-hand side."
  },
  {
   "id": "3805031bd7ac",
@@ -2133,7 +2133,7 @@
    "Cyclists."
   ],
   "image": "photos/photo_15345_0.jpg",
-  "answer": null
+  "answer": "Motor homes."
  },
  {
   "id": "a51d50e8cdd2",
@@ -2145,7 +2145,7 @@
    "It makes you feel more calm towards other drivers."
   ],
   "image": null,
-  "answer": null
+  "answer": "It negatively effects your ability to react quickly and makes you feel drowsy."
  },
  {
   "id": "23cbab962d08",
@@ -2157,7 +2157,7 @@
    "The noise and pollution from your exhaust will be greater."
   ],
   "image": null,
-  "answer": null
+  "answer": "The noise and pollution from your exhaust will be greater."
  },
  {
   "id": "4c9703e97fb5",
@@ -2169,7 +2169,7 @@
    "There is a with-flow bus land and bicycle lane coming up on your right."
   ],
   "image": "photos/photo_15337_0.jpg",
-  "answer": null
+  "answer": "Buses, cyclists and taxis can only use this lane during the hours displayed."
  },
  {
   "id": "2001c505dec9",
@@ -2181,7 +2181,7 @@
    "Change to a high gear."
   ],
   "image": null,
-  "answer": null
+  "answer": "Slower than normal."
  },
  {
   "id": "b243574e1e46",
@@ -2193,7 +2193,7 @@
    "It might act like a mirror and make it harder to see through."
   ],
   "image": null,
-  "answer": null
+  "answer": "It might act like a mirror and make it harder to see through."
  },
  {
   "id": "1c6aa2c4d8e4",
@@ -2205,7 +2205,7 @@
    "The occupants of the vehicle could be thrown forward."
   ],
   "image": null,
-  "answer": null
+  "answer": "The occupants of the vehicle could be thrown forward."
  },
  {
   "id": "d59cd4a9d95b",
@@ -2217,7 +2217,7 @@
    "Pedestrians not allowed on the street during hours displayed on the sign."
   ],
   "image": "photos/photo_15324_0.jpg",
-  "answer": null
+  "answer": "Pedestrian only area ahead, no vehicles allowed outside the hours displayed on the sign."
  },
  {
   "id": "40127d8f9a66",
@@ -2229,7 +2229,7 @@
    "May be deer on the road ahead."
   ],
   "image": "photos/photo_15319_0.jpg",
-  "answer": null
+  "answer": "May be sheep on the road ahead."
  },
  {
   "id": "3019a4cbdbef",
@@ -2241,7 +2241,7 @@
    "Check in the rear view mirror only."
   ],
   "image": null,
-  "answer": null
+  "answer": "Check in all mirrors and blind spots."
  },
  {
   "id": "edba9e74e305",
@@ -2253,7 +2253,7 @@
    "Just scrape off a little bit of ice, enough to see through a small gap."
   ],
   "image": null,
-  "answer": null
+  "answer": "Remove the ice from the window before driving."
  },
  {
   "id": "474ae98d10e6",
@@ -2265,7 +2265,7 @@
    "Reduce your speed."
   ],
   "image": null,
-  "answer": null
+  "answer": "Pull over to a safe place and check the issue."
  },
  {
   "id": "1e0b22513165",
@@ -2277,7 +2277,7 @@
    "Put on your hazard lights to let other road users know."
   ],
   "image": null,
-  "answer": null
+  "answer": "Maintain a suitable distance from the vehicle so that other vehicles may pass them out."
  },
  {
   "id": "d144ca790088",
@@ -2289,7 +2289,7 @@
    "To protect children if the vehicle is involved in a crash."
   ],
   "image": null,
-  "answer": null
+  "answer": "It stops you from being thrown to the front in a crash or if the vehicle suddenly stops."
  },
  {
   "id": "2c056c10a1de",
@@ -2301,7 +2301,7 @@
    "Your vehicles temperature."
   ],
   "image": "photos/photo_15299_0.jpg",
-  "answer": null
+  "answer": "Engine in revolutions per minute."
  },
  {
   "id": "a2800e89b5f2",
@@ -2313,7 +2313,7 @@
    "Decrease your tyre pressure."
   ],
   "image": null,
-  "answer": null
+  "answer": "Make sure your tyre pressure is normal."
  },
  {
   "id": "915ab781836b",
@@ -2325,7 +2325,7 @@
    "Vehicles approaching from the front may continue."
   ],
   "image": "photos/photo_15289_0.jpg",
-  "answer": null
+  "answer": "Vehicles must switch to the left lane."
  },
  {
   "id": "3bcf6b3c9cf9",
@@ -2337,7 +2337,7 @@
    "Approaching a pedestrian crossing."
   ],
   "image": "photos/photo_15285_0.jpg",
-  "answer": null
+  "answer": "Approaching a school."
  },
  {
   "id": "1c19b6750f30",
@@ -2349,7 +2349,7 @@
    "You should slow down, stay to the lft and remain alert for any hazards that may be in front."
   ],
   "image": null,
-  "answer": null
+  "answer": "You should slow down, stay to the lft and remain alert for any hazards that may be in front."
  },
  {
   "id": "2dd1cfa0cd67",
@@ -2361,7 +2361,7 @@
    "Drive forward to the centre of the junction and wait for a break in the oncoming traffic."
   ],
   "image": null,
-  "answer": null
+  "answer": "Drive forward to the centre of the junction and wait for a break in the oncoming traffic."
  },
  {
   "id": "9315af3b0e4d",
@@ -2373,7 +2373,7 @@
    "They could car share to reduce traffic and emissions."
   ],
   "image": null,
-  "answer": null
+  "answer": "They could car share to reduce traffic and emissions."
  },
  {
   "id": "560ad53b97a6",
@@ -2385,7 +2385,7 @@
    "Airport exit."
   ],
   "image": "photos/photo_15267_0.jpg",
-  "answer": null
+  "answer": "May be low flying aircraft in this area."
  },
  {
   "id": "99f8a91c7ca3",
